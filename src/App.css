@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  background: #baf2b2;
+  border: 5px solid green;
+  padding: 20px;
+  display: grid;
+  grid-template-rows: 1fr 2fr 1fr;
+  gap: 20px;
+}
+
+.section {
+  border: 5px solid blue;
+  padding: 20px;
+  background: #cceeff;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+}
+
+.peach-box {
+  background: peachpuff;
+  border: 5px solid salmon;
+  padding: 10px;
+  display: grid;
+}
+
+.red-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px; 
+}
+
+.name-box {
+  background: #f8c6c0;
+  border: 5px solid red;
+  display: grid;
+  place-items: center;
+  font-size: 3.5rem;
+  color: white;
+}
+
+.middle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.middle .left {
+  background: lightpink;
+  border: 5px solid brown;
+}
+
+.middle .right {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+.middle .right div {
+  background: lightpink;
+  border: 5px solid brown;
+}
+
+.bottom {
+  border: 5px solid blue;
+  padding: 20px;
+  background: #cceeff;
+  display: grid;
+  grid-template-columns: 3fr 2fr 3fr; 
+  gap: 20px;
+}
+
+.center {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.footer-tag {
+  border: 5px solid salmon;
+  background: peachpuff;
+  display: grid;
+  place-items: center;
+  font-size: 2.5rem;
+  color: white;
+}
+
+.side {
+  border: 5px solid #5e50c2;
+  background: lavender;
+}
+
+.box {
+  background: peachpuff;
+  border: 5px solid salmon;
+}
